@@ -1,12 +1,12 @@
 import React from "react";
-import Navbar from "../Comonets/Navbar";
+import Navbar from "../Componets/Navbar";
 import Product from "./Product";
-import HeroSection from "../Comonets/HeroSection";
-import Categories from "../Comonets/Categories";
+import HeroSection from "../Componets/HeroSection";
+import Categories from "../Componets/Categories";
 import ProductSection from "./ProductSection";
 import Banner2 from "./Banner2";
-import Finishing from "../comonets/Finishing";
-import BannersSection from "../Comonets/BannersSection";
+import Finishing from "../Componets/Finishing";
+import BannersSection from "../Componets/BannersSection";
 
 
 
@@ -17,9 +17,9 @@ import "swiper/css";
 import "swiper/css/navigation";
 import { motion } from "framer-motion";
 import "swiper/css/pagination";
-import CategorySection from "../Comonets/Categories";
+import CategorySection from "../Componets/Categories";
 import BlogSection from "./Blog";
-import Footer from "../Comonets/Footer";
+import Footer from "../Componets/Footer";
 
 
 
